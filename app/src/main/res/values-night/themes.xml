@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JazzBookshelf" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#C97C5B</item>
+        <item name="colorPrimaryDark">#A66750</item>
+        <item name="colorAccent">#C97C5B</item>
+        <item name="android:statusBarColor">#A66750</item>
+    </style>
+</resources>
